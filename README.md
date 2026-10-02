@@ -1,6 +1,6 @@
 # Hi, I'm Jeanne Grenet 👋
 
-**Front-end Developer** @ [BearStudio](https://www.bearstudio.fr/) · Organizer @ [Fork it! Community](https://www.forkit.community/) · Student @ CESI Rouen
+**Full-Stack Developer** @ Magnolia.fr · Student @ CESI Rouen
 
 ---
 
